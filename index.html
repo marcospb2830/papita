@@ -7,9 +7,15 @@
 <style>
   html, body { margin: 0; height: 100%; background: #050505; }
   video { display: block; width: 100%; height: 100%; object-fit: contain; }
+  button { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    padding: 18px 28px; font-size: 22px; border: 0; border-radius: 40px; background: #f03c6e; color: #fff; }
 </style>
 </head>
 <body>
-<video src="papita_final_para_enviar.mp4" autoplay muted loop playsinline controls></video>
+<video id="v" src="papita_con_musica.mp4" loop playsinline preload="auto"></video>
+<button id="b">Toca para abrir 💌</button>
+<script>
+  b.onclick = () => { v.play(); v.controls = true; b.remove(); };
+</script>
 </body>
 </html>
